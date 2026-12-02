@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/leonardo-fontinele-44404726a/"><img src="https://img.shields.io/badge/LinkedIn-Leonardo%20Fontinele-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/leonardofontinele/"><img src="https://img.shields.io/badge/LinkedIn-Leonardo%20Fontinele-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:leonardoqfontinele@gmail.com"><img src="https://img.shields.io/badge/E--mail-leonardoqfontinele%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
   <img src="https://img.shields.io/badge/Local-Goiás%2C%20Brasil-2EA043?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Goiás, Brasil">
 </p>
