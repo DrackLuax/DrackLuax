@@ -34,7 +34,7 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 |---|---|---|
 | [Asset Triage PWA](https://github.com/DrackLuax/triagem-patrimonio) | Offline mobile web app that reads a barcode or the printed asset number (OCR) and tells the operator, by voice and color, whether a book is on the donation list. No data leaves the device. Built for the inventory triage of an institutional library. Includes 27 automated tests. | JavaScript, PWA, OCR, Python |
 | [IT Support & Networking Portfolio](https://github.com/DrackLuax/suporte-ti-redes-portfolio) | Network labs in Cisco Packet Tracer, troubleshooting cases documented as problem, diagnosis and solution, and support automation scripts. | Cisco, PowerShell |
-| [School Lending System (FAB)](https://github.com/liamelliotz/fab) | Team project (5 people) for lending school equipment and managing consumables. I delivered the live demo at the SENAI Demo Day. | Angular, NestJS, TypeScript |
+| [School Lending System (FAB)](https://github.com/liamelliotz/fab) | Team project (5 people) for lending school equipment and managing consumables. I am responsible for the live demo at the SENAI Demo Day (December 2026). | Angular, NestJS, TypeScript |
 | [Back-end Track & School API](https://github.com/DrackLuax/codificacao-back-end) | From plain Node.js to a NestJS API with validation (Zod), error handling, image upload and Swagger documentation. | Node.js, NestJS, TypeScript |
 | [E-commerce](https://github.com/DrackLuax/e-commerce) | Angular store with login, cart, checkout and an admin area with access control. | Angular, TypeScript |
 
