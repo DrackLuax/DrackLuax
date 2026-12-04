@@ -1,65 +1,47 @@
-<h1 align="center">Olá, eu sou o Leonardo Fontinele 👋</h1>
+# Leonardo Fontinele
 
-<p align="center">
-  <b>Técnico em Redes de Computadores (IFAP) · Suporte de TI e Infraestrutura · Cibersegurança (SOC / Blue Team) em formação</b><br>
-  Full Stack em formação no SENAI — Angular, NestJS e TypeScript
-</p>
+**IT Support & Infrastructure | Network Technician | Aspiring SOC Analyst (Blue Team)**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/leonardofontinele/"><img src="https://img.shields.io/badge/LinkedIn-Leonardo%20Fontinele-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:leonardoqfontinele@gmail.com"><img src="https://img.shields.io/badge/E--mail-leonardoqfontinele%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <img src="https://img.shields.io/badge/Local-Goiás%2C%20Brasil-2EA043?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Goiás, Brasil">
-</p>
+Network Technician (IFAP, Brazil) focused on IT support, infrastructure and security operations. I also build web applications with Angular and NestJS, which helps me understand the systems I support and protect.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-leonardofontinele-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardofontinele/)
+[![Email](https://img.shields.io/badge/Email-leonardoqfontinele%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:leonardoqfontinele@gmail.com)
+![Location](https://img.shields.io/badge/Location-Goi%C3%A1s%2C%20Brazil-555555?style=flat-square)
 
 ---
 
-## 🧭 Sobre mim
+### About
 
-- 🎓 **Técnico em Redes de Computadores** pelo Instituto Federal do Amapá (IFAP)
-- 💻 Cursando **Programador Full Stack** no SENAI (Programa Autonomia e Renda Petrobras)
-- 🛡️ Estudando **monitoramento e resposta a incidentes (SOC / Blue Team)**
-- 🏅 **Medalha de ouro** na Olimpíada Nacional de Ciências (2024)
-- 🌎 Inglês intermediário (B1)
-- 🎯 Buscando minha **primeira vaga em Suporte de TI, Infraestrutura, NOC ou SOC** — remoto ou presencial no norte de Goiás
+- Network Technician — Federal Institute of Amapá (IFAP), 2023–2025
+- Full Stack Developer program — SENAI (Petrobras "Autonomia e Renda" program), 2026
+- Gold medal — Brazilian National Science Olympiad (ONC), 2024
+- Languages: Portuguese (native), English (intermediate, B1)
+- Open to entry-level roles in **IT Support (L1/L2), Infrastructure, NOC or SOC** — remote or on-site in northern Goiás, Brazil
 
-## 🛠️ O que eu sei fazer
+### Skills
 
-**Redes e infraestrutura**
+| Area | Tools and concepts |
+|---|---|
+| Networking | TCP/IP, VLANs, routing, DNS, DHCP, structured cabling, fiber optics (FTTH), Cisco Packet Tracer |
+| Systems | Windows Server, end-user support, hardware and software troubleshooting |
+| Security (in progress) | Threat landscape, endpoint security, SIEM fundamentals, MITRE ATT&CK |
+| Scripting | PowerShell, Python |
+| Development | TypeScript, JavaScript, Angular, NestJS, Node.js, Git |
 
-![Cisco](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Redes](https://img.shields.io/badge/VLAN%20·%20DNS%20·%20DHCP-555555?style=flat-square)
-![Fibra](https://img.shields.io/badge/Fibra%20óptica%20(FTTH)-555555?style=flat-square)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+### Featured projects
 
-**Desenvolvimento**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## 🚀 Projetos em destaque
-
-| Projeto | O que é | Tecnologias |
+| Project | Description | Stack |
 |---|---|---|
-| [**Triagem de Patrimônio**](https://github.com/DrackLuax/triagem-patrimonio) | App de celular que lê o código de barras ou o número da plaqueta e avisa **por voz e cor** se o livro está na lista de doação. Funciona **sem internet** e nenhum dado sai do aparelho. Criado para a triagem do acervo de uma biblioteca institucional. | JavaScript · PWA · OCR · Python |
-| [**Portfólio de Redes e Suporte**](https://github.com/DrackLuax/suporte-ti-redes-portfolio) | Laboratórios de rede no Cisco Packet Tracer, casos de troubleshooting no formato *problema → diagnóstico → solução* e scripts de automação de suporte. | Cisco · PowerShell |
-| [**API Escola + Back-end**](https://github.com/DrackLuax/codificacao-back-end) | Trilha completa de back-end: do Node.js puro a uma API em NestJS com validação (Zod), tratamento de erros, upload de imagens e documentação Swagger. | Node.js · NestJS · TypeScript |
-| [**E-commerce**](https://github.com/DrackLuax/e-commerce) | Loja em Angular com login, carrinho, checkout e área administrativa com controle de acesso. | Angular · TypeScript |
-| [**Meu Portfólio**](https://github.com/DrackLuax/meu-portfolio) | Portfólio pessoal desenhado no Figma e construído em Angular. | Angular · Figma |
+| [Asset Triage PWA](https://github.com/DrackLuax/triagem-patrimonio) | Offline mobile web app that reads a barcode or the printed asset number (OCR) and tells the operator, by voice and color, whether a book is on the donation list. No data leaves the device. Built for the inventory triage of an institutional library. Includes 27 automated tests. | JavaScript, PWA, OCR, Python |
+| [IT Support & Networking Portfolio](https://github.com/DrackLuax/suporte-ti-redes-portfolio) | Network labs in Cisco Packet Tracer, troubleshooting cases documented as problem, diagnosis and solution, and support automation scripts. | Cisco, PowerShell |
+| [School Lending System (FAB)](https://github.com/liamelliotz/fab) | Team project (5 people) for lending school equipment and managing consumables. I delivered the live demo at the SENAI Demo Day. | Angular, NestJS, TypeScript |
+| [Back-end Track & School API](https://github.com/DrackLuax/codificacao-back-end) | From plain Node.js to a NestJS API with validation (Zod), error handling, image upload and Swagger documentation. | Node.js, NestJS, TypeScript |
+| [E-commerce](https://github.com/DrackLuax/e-commerce) | Angular store with login, cart, checkout and an admin area with access control. | Angular, TypeScript |
 
-## 📈 O que estou estudando agora
+### Current focus
 
-- [ ] Linux para administração de sistemas
-- [ ] Active Directory em laboratório (Windows Server)
-- [ ] Análise de tráfego com Wireshark
-- [ ] SIEM com Wazuh e o framework MITRE ATT&CK
-- [ ] Certificações gratuitas: Cisco Networking Academy e Fortinet
-
----
-
-<p align="center"><i>Aberto a oportunidades em Suporte de TI, Infraestrutura e Segurança. Vamos conversar!</i></p>
+- [ ] Fortinet Certified Fundamentals (FCF) in Cybersecurity
+- [ ] Linux administration (Linux Foundation LFS101)
+- [ ] Active Directory and help desk home lab (Windows Server, GPO, osTicket)
+- [ ] Cisco Junior Cybersecurity Analyst career path
+- [ ] SOC home lab with Wazuh, Sysmon and MITRE ATT&CK
