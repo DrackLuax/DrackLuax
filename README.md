@@ -10,6 +10,16 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 
 ---
 
+### Experience
+
+**IT Assistant Intern** — Cabo Norte Topografia e Georreferenciamento (Macapá, Brazil) · Oct 2026 – present
+
+- Set up and configured the office network, with connectivity testing and troubleshooting
+- Assembled computers and installed and configured operating systems, drivers and work software
+- Day-to-day end-user support for hardware, software and network issues
+- Organized and processed the company's data and digital files
+- Built, published and maintain the company website, [cabonortetopo.com](https://cabonortetopo.com)
+
 ### About
 
 - Network Technician — Federal Institute of Amapá (IFAP), 2023–2025
@@ -23,7 +33,7 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 | Area | Tools and concepts |
 |---|---|
 | Networking | TCP/IP, VLANs, routing, DNS, DHCP, structured cabling, fiber optics (FTTH), Cisco Packet Tracer |
-| Systems | Windows Server, end-user support, hardware and software troubleshooting |
+| Systems | Windows Server, Active Directory, end-user support, computer assembly, hardware and software troubleshooting, Microsoft Office |
 | Security (in progress) | Threat landscape, endpoint security, SIEM fundamentals, MITRE ATT&CK |
 | Scripting | PowerShell, Python |
 | Development | TypeScript, JavaScript, Angular, NestJS, Node.js, Git |
@@ -37,6 +47,15 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 | [School Lending System (FAB)](https://github.com/liamelliotz/fab) | Team project (5 people) for lending school equipment and managing consumables. I am responsible for the live demo at the SENAI Demo Day (December 2026). | Angular, NestJS, TypeScript |
 | [Back-end Track & School API](https://github.com/DrackLuax/codificacao-back-end) | From plain Node.js to a NestJS API with validation (Zod), error handling, image upload and Swagger documentation. | Node.js, NestJS, TypeScript |
 | [E-commerce](https://github.com/DrackLuax/e-commerce) | Angular store with login, cart, checkout and an admin area with access control. | Angular, TypeScript |
+
+### Training
+
+| Course | Provider | Status |
+|---|---|---|
+| Network Support and Security | Cisco Networking Academy | In progress |
+| Cybersecurity from Zero to Practice | Santander Open Academy | In progress |
+| Information and Communication Technology | SENAI Amapá | Completed, 2025 |
+| Customer Service | Sebrae | Completed, 2025 |
 
 ### Current focus
 
