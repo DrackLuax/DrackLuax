@@ -52,8 +52,6 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 
 | Course | Provider | Status |
 |---|---|---|
-| Network Support and Security | Cisco Networking Academy | In progress |
-| Cybersecurity from Zero to Practice | Santander Open Academy | In progress |
 | Information and Communication Technology | SENAI Amapá | Completed, 2025 |
 | Customer Service | Sebrae | Completed, 2025 |
 
