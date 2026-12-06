@@ -25,7 +25,7 @@ Network Technician (IFAP, Brazil) working in IT support and infrastructure, on t
 - Network Technician — Federal Institute of Amapá (IFAP), 2023–2025
 - Full Stack Developer program — SENAI (Petrobras "Autonomia e Renda" program), 2026
 - Gold medal — Brazilian National Science Olympiad (ONC), 2024
-- Languages: Portuguese (native), English (intermediate, B1)
+- Languages: Portuguese (native), English (intermediate, B1 — [EF SET 49/100](https://cert.efset.org/SqWfcv))
 - Open to entry-level roles in **IT Support (L1/L2), Infrastructure, Cloud or DevOps** — remote or on-site in Macapá (AP), Brazil — relocating to Goiás in 2027
 
 ### Skills
