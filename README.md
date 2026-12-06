@@ -32,8 +32,8 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 
 | Area | Tools and concepts |
 |---|---|
-| Networking | TCP/IP, VLANs, routing, DNS, DHCP, structured cabling, fiber optics (FTTH), Cisco Packet Tracer |
-| Systems | Windows Server, Active Directory, end-user support, computer assembly, hardware and software troubleshooting, Microsoft Office |
+| Networking | TCP/IP, subnetting and VLSM, VLANs, inter-VLAN routing, ACLs, structured cabling, fiber optics (FTTH), Cisco Packet Tracer |
+| Systems | Windows Server, Active Directory, Group Policy, DNS, DHCP, end-user support, computer assembly, hardware and software troubleshooting, Microsoft Office |
 | Security (in progress) | Threat landscape, endpoint security, SIEM fundamentals, MITRE ATT&CK |
 | Scripting | PowerShell, Python |
 | Development | TypeScript, JavaScript, Angular, NestJS, Node.js, Git |
@@ -43,7 +43,7 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 | Project | Description | Stack |
 |---|---|---|
 | [Asset Triage PWA](https://github.com/DrackLuax/triagem-patrimonio) | Offline mobile web app that reads a barcode or the printed asset number (OCR) and tells the operator, by voice and color, whether a book is on the donation list. No data leaves the device. Built for the inventory triage of an institutional library. Includes 27 automated tests. | JavaScript, PWA, OCR, Python |
-| [IT Support & Networking Portfolio](https://github.com/DrackLuax/suporte-ti-redes-portfolio) | Network labs in Cisco Packet Tracer, troubleshooting cases documented as problem, diagnosis and solution, and support automation scripts. | Cisco, PowerShell |
+| [IT Support & Networking Portfolio](https://github.com/DrackLuax/suporte-ti-redes-portfolio) | 3 Cisco Packet Tracer labs (VLANs, inter-VLAN routing, DHCP, ACL), an Active Directory + help desk lab guide, PowerShell tools for inventory and network diagnosis, a subnet/VLSM calculator with 17 tests, and a 6-article support knowledge base. CI on GitHub Actions. | Cisco IOS, PowerShell, Python |
 | [School Lending System (FAB)](https://github.com/liamelliotz/fab) | Team project (5 people) for lending school equipment and managing consumables. I am responsible for the live demo at the SENAI Demo Day (December 2026). | Angular, NestJS, TypeScript |
 | [Back-end Track & School API](https://github.com/DrackLuax/codificacao-back-end) | From plain Node.js to a NestJS API with validation (Zod), error handling, image upload and Swagger documentation. | Node.js, NestJS, TypeScript |
 | [E-commerce](https://github.com/DrackLuax/e-commerce) | Angular store with login, cart, checkout and an admin area with access control. | Angular, TypeScript |
@@ -54,11 +54,3 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 |---|---|---|
 | Information and Communication Technology | SENAI Amapá | Completed, 2025 |
 | Customer Service | Sebrae | Completed, 2025 |
-
-### Current focus
-
-- [ ] Fortinet Certified Fundamentals (FCF) in Cybersecurity
-- [ ] Linux administration (Linux Foundation LFS101)
-- [ ] Active Directory and help desk home lab (Windows Server, GPO, osTicket)
-- [ ] Cisco Junior Cybersecurity Analyst career path
-- [ ] SOC home lab with Wazuh, Sysmon and MITRE ATT&CK
