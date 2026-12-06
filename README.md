@@ -1,8 +1,8 @@
 # Leonardo Fontinele
 
-**IT Support & Infrastructure | Network Technician | Aspiring SOC Analyst (Blue Team)**
+**IT Support & Infrastructure | Network Technician | Aspiring DevSecOps Engineer**
 
-Network Technician (IFAP, Brazil) focused on IT support, infrastructure and security operations. I also build web applications with Angular and NestJS, which helps me understand the systems I support and protect.
+Network Technician (IFAP, Brazil) working in IT support and infrastructure, on the path to Cloud and DevSecOps: automating infrastructure, building delivery pipelines and putting security into every step. I also build web applications with Angular and NestJS, which helps me understand the software I deploy and protect.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-leonardofontinele-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardofontinele/)
 [![Email](https://img.shields.io/badge/Email-leonardoqfontinele%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:leonardoqfontinele@gmail.com)
@@ -26,7 +26,7 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 - Full Stack Developer program — SENAI (Petrobras "Autonomia e Renda" program), 2026
 - Gold medal — Brazilian National Science Olympiad (ONC), 2024
 - Languages: Portuguese (native), English (intermediate, B1)
-- Open to entry-level roles in **IT Support (L1/L2), Infrastructure, NOC or SOC** — remote or on-site in northern Goiás, Brazil
+- Open to entry-level roles in **IT Support (L1/L2), Infrastructure, Cloud or DevOps** — remote or on-site in northern Goiás, Brazil
 
 ### Skills
 
@@ -34,7 +34,7 @@ Network Technician (IFAP, Brazil) focused on IT support, infrastructure and secu
 |---|---|
 | Networking | TCP/IP, subnetting and VLSM, VLANs, inter-VLAN routing, ACLs, structured cabling, fiber optics (FTTH), Cisco Packet Tracer |
 | Systems | Windows Server, Active Directory, Group Policy, DNS, DHCP, end-user support, computer assembly, hardware and software troubleshooting, Microsoft Office |
-| Security (in progress) | Threat landscape, endpoint security, SIEM fundamentals, MITRE ATT&CK |
+| Security | Security fundamentals, network ACLs, least-privilege access with Active Directory groups |
 | Scripting | PowerShell, Python |
 | Development | TypeScript, JavaScript, Angular, NestJS, Node.js, Git |
 
