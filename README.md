@@ -6,7 +6,7 @@ Network Technician (IFAP, Brazil) working in IT support and infrastructure, on t
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-leonardofontinele-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardofontinele/)
 [![Email](https://img.shields.io/badge/Email-leonardoqfontinele%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:leonardoqfontinele@gmail.com)
-![Location](https://img.shields.io/badge/Location-Goi%C3%A1s%2C%20Brazil-555555?style=flat-square)
+![Location](https://img.shields.io/badge/Location-Macap%C3%A1%2C%20Brazil-555555?style=flat-square)
 
 ---
 
@@ -26,7 +26,7 @@ Network Technician (IFAP, Brazil) working in IT support and infrastructure, on t
 - Full Stack Developer program — SENAI (Petrobras "Autonomia e Renda" program), 2026
 - Gold medal — Brazilian National Science Olympiad (ONC), 2024
 - Languages: Portuguese (native), English (intermediate, B1)
-- Open to entry-level roles in **IT Support (L1/L2), Infrastructure, Cloud or DevOps** — remote or on-site in northern Goiás, Brazil
+- Open to entry-level roles in **IT Support (L1/L2), Infrastructure, Cloud or DevOps** — remote or on-site in Macapá (AP), Brazil — relocating to Goiás in 2027
 
 ### Skills
 
